@@ -48,7 +48,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--ivoire
 .btn.clair:hover{background:var(--cypres);color:var(--ivoire)}
 
 /* Héro */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(40px,7vw,96px) 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(40px,7vw,96px)}
 .hero p.intro{max-width:46ch;margin:22px 0 32px;font-size:17px}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
 .scene{position:relative;aspect-ratio:1/1.05;background:var(--lin);overflow:hidden}
@@ -116,14 +116,15 @@ footer{background:var(--encre);color:var(--lin);padding:56px 0 40px;font-size:14
 .pied p{margin:0}
 .mention{margin-top:40px;padding-top:20px;border-top:1px solid #3a352f;font-size:12.5px;color:#a79d8c}
 
-@media (max-width:860px){
+@media (max-width:960px){
+  .nav ul{display:none}
   .hero,.duo,.tete{grid-template-columns:minmax(0,1fr)}
   .grille{grid-template-columns:minmax(0,1fr)}
   .pied{grid-template-columns:minmax(0,1fr)}
   .scene{aspect-ratio:4/3}
 }
 @media (max-width:600px){
-  .nav ul{display:none}
+  .nav .btn{display:none}
   .rang{grid-template-columns:minmax(0,1fr)}
   .hero{padding-top:28px}
 }
